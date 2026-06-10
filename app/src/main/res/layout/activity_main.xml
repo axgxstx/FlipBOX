@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#323232"
+    tools:context=".MainActivity" >
+
+    <ImageView
+        android:id="@+id/fundo_tela"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/fundo_blur_app"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.28"
+        app:layout_constraintWidth_percent="0.7"
+        app:srcCompat="@drawable/logo" />
+
+    <Button
+        android:id="@+id/btnSelectGender"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:icon="@drawable/nota_musical"
+        app:iconSize="18dp"
+        app:iconTint="@color/white"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"
+
+        android:backgroundTint="#774635"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:shadowColor="#513329"
+        android:text="Iniciar"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/fundo_tela"
+        app:layout_constraintStart_toStartOf="@+id/fundo_tela"
+        app:layout_constraintTop_toBottomOf="@+id/logo"
+        app:layout_constraintVertical_bias="0.166"
+        app:layout_constraintWidth_percent="0.6"
+        app:rippleColor="#C78667" />
+
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@android:color/transparent"
+        app:strokeWidth="1dp"
+        app:strokeColor="#FFFFFF"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:text="Histórico"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/fundo_tela"
+        app:layout_constraintHorizontal_bias="0.934"
+        app:layout_constraintStart_toStartOf="@+id/fundo_tela"
+        app:layout_constraintTop_toBottomOf="@+id/btnSelectGender"
+        app:layout_constraintVertical_bias="0.943"
+        app:layout_constraintWidth_percent="0.3"
+        app:rippleColor="#C78667" />
+
+    <TextView
+        android:id="@+id/txtDescricaoApp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Descubra novos sons! Gire o carrossel, escolha seu gênero musical favorito e deixe o Flipbox sortear um álbum incrível para a sua playlist."
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnHistory"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnSelectGender"
+        app:layout_constraintVertical_bias="0.23"
+        app:layout_constraintWidth_percent="0.8" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="39dp"
+        android:text="Pronto para explorar?"
+        android:textColor="#FFFDFD"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnSelectGender"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.277"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logo"
+        app:layout_constraintVertical_bias="0.363" />
+</androidx.constraintlayout.widget.ConstraintLayout>
